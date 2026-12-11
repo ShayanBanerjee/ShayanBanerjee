@@ -3,7 +3,7 @@
 
 **AI Engineer · Consultant · Research Enthusiast**
 
-I am an AI Engineer and Consultant at Accenture, working at the
+I am an AI Engineer and Consultant, working at the
 intersection of artificial intelligence, software engineering and
 applied research.
 
